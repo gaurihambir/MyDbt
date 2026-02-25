@@ -1,2 +1,2 @@
-select * from customer
+select * from dbtdatabase.public.customer
 
