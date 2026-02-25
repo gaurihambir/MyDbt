@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: dbtmodel
+    description: "Customer model"
+    columns:
+      - name: custid
+        tests:
+          - unique
+          - not_null
+          - accepted_values:
+              values:
+              - 1
+              - 2 
+          - relationships:
+              to: ref('model_name')
+              field: field_name
